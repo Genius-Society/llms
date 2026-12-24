@@ -42,5 +42,3 @@ jobs:
       - name: Keep repository active
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         uses: worm-holes/keep-gh-ci-active-action@main
-        with:
-          days: "58"
